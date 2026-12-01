@@ -7,7 +7,7 @@
 | **Week 1** | 12/2（三） | 抽卡運勢小工具 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/candy02058912/leeming-python-colab/blob/main/week01.ipynb) |
 | Week 2 | 12/9（三） | 網路爬蟲情報牆 | *即將開放* |
 | Week 3 | 12/16（三） | 店家叫號即時推播 | *即將開放* |
-| Week 4 | 12/23（三） | 自媒體自動排圖 | *即將開放* |
+| Week 4 | 12/23（三） | 自媒體圖片排版 | *即將開放* |
 | Week 5 | 12/30（三） | 文字轉語音配音 | *即將開放* |
 | Week 6 | 1/6（三） | 專屬角色 AI 小助理 | *即將開放* |
 
